@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Well-Log-ML-Interpretation: Automated Petrophysical Evaluation & Lithofacies Classification"
+message: "If you use this software in research or engineering workflows, please cite it as below."
+type: software
+authors:
+  - given-names: "Priyesh Shailesh"
+    family-names: "Kulkarni"
+    orcid: "https://orcid.org/0009-0008-4571-3844"
+    affiliation: "MIT World Peace University (MIT-WPU), Pune"
+repository-code: "https://github.com/priyeshskulkarni/Well-Log-ML-Interpretation"
+url: "https://priyeshskulkarni.github.io/"
+license: MIT
+abstract: "Petrophysical well-log interpreter combining Larionov clay volume, density-neutron porosity, Archie water saturation, and Gaussian Naive Bayes lithofacies classification."
